@@ -1,3 +1,25 @@
+<div align="center">
+
+<!-- Header Banner -->
+<img src="file_0000000037ec8211bec6394efcddd783.png" alt="Md Sabbir Hossen - Full-Stack Engineer & Web Architect" width="100%" style="border-radius: 8px;" />
+
+<br/>
+
+<!-- Animated Typing SVG -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Web+Designer+%26+Full-Stack+Developer;1%2B+Years+of+Crafting+Digital+Experiences;Mastering+MERN+Full+Stack+Engineering;Transforming+Ideas+into+Scalable+Web+Products)](https://git.io/typing-svg)
+
+<!-- Profile Badges -->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Sabbirromanbai&style=for-the-badge&color=10B981&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://github.com/choyon-dev?tab=followers"><img src="https://img.shields.io/github/followers/Sabbirromanbai?style=for-the-badge&color=10B981&labelColor=0d1117&logo=github" alt="Followers" /></a>
+  <a href="https://Sabbirromanbai"><img src="https://img.shields.io/badge/Sabbirromanbai-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+</p>
+
+</div>
+
+---
+
+
 # Hi, I'm Md Sabbir Hossen 👋
 
 **Full-Stack Web Developer** from Chittagong, Bangladesh.
