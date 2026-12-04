@@ -6,7 +6,7 @@
 <br/>
 
 <!-- Animated Typing SVG -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Web+Designer+%26+Full-Stack+Developer;1%2B+Years+of+Crafting+Digital+Experiences;Mastering+MERN+Full+Stack+Engineering;Transforming+Ideas+into+Scalable+Web+Products)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Web+Designer+%26+Full-Stack+Developer;1.5%2B+Years+of+Crafting+Digital+Experiences;Mastering+MERN+Full+Stack+Engineering;Transforming+Ideas+into+Scalable+Web+Products)](https://git.io/typing-svg)
 
 <!-- Profile Badges -->
 <p>
